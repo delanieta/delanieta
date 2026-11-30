@@ -24,10 +24,6 @@
 
 <br>
 
-<img src="./learning.svg" alt="Actualmente aprendiendo sistemas, redes, ciberseguridad, virtualización, bases de datos y programación" width="100%" />
-
-<br>
-
 <a href="https://delanieta.github.io/Fundamentos-de-Hardware/">
   <img src="./projects.svg" alt="Acceder a Hardware Lab" width="100%" />
 </a>
