@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="188" viewBox="0 0 1200 188" role="img" aria-labelledby="title desc">
+  <title id="title">03. Mis proyectos — Hardware Lab</title>
+  <desc id="desc">Hardware Lab. Fundamentos de Hardware, ASIR. Apuntes, preguntas, calculadoras y simuladores. Proyecto publicado.</desc>
+  <style>
+    .signal { animation: signal 3.5s ease-in-out infinite; }
+    @keyframes signal { 0%,100% { opacity: 1; } 50% { opacity: .48; } }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+  </style>
+  <g font-family="'Liberation Mono',Consolas,monospace">
+    <rect x="31" y="24" width="5" height="32" rx="2" fill="#245A91"/>
+    <text x="49" y="49" font-size="27" fill="#58A6FF" font-weight="700">03 /</text>
+    <text x="125" y="49" font-size="27" fill="#E6EDF3" font-weight="700">Mis proyectos</text>
+    <text x="1160" y="47" font-size="15" fill="#58A6FF" text-anchor="end" letter-spacing="1.2">PROJECTS.LOG</text>
+    <path d="M32 70 H1168" stroke="#142D4E"/>
+    <g fill="none" stroke="#58A6FF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M50 105 L63 118 L50 131 M69 131 H85"/>
+    </g>
+    <text x="106" y="123" font-size="29" fill="#E6EDF3" font-weight="700">HARDWARE LAB</text>
+    <text x="106" y="151" font-size="21" fill="#58A6FF">Fundamentos de Hardware · ASIR</text>
+    <text x="106" y="178" font-size="20" fill="#E6EDF3" opacity=".78">Apuntes, preguntas, calculadoras y simuladores.</text>
+    <circle class="signal" cx="1012" cy="113" r="5" fill="#58A6FF"/>
+    <text x="1030" y="119" font-size="17" fill="#58A6FF" font-weight="700">PUBLICADO</text>
+  </g>
+</svg>
