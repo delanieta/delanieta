@@ -41,5 +41,5 @@
 ### `Mi actividad en GitHub`
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/delanieta/delanieta/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/delanieta/delanieta/output/snake.svg?v=2" alt="Snake animation" width="100%" />
 </p>
