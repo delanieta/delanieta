@@ -25,18 +25,20 @@
 <br>
 
 <a href="https://delanieta.github.io/Fundamentos-de-Hardware/">
-  <img src="./projects.svg" alt="Acceder a Hardware Lab" width="100%" />
+  <img src="./projects-blue.svg" alt="Hardware Lab" width="100%" />
 </a>
 
-<a href="https://github.com/delanieta/Fundamentos-de-Hardware">
-  <img src="https://img.shields.io/badge/VER-REPOSITORIO-7A1224?style=for-the-badge&logo=github&logoColor=white&labelColor=202020" />
-</a>
+<p align="center">
+  <a href="https://delanieta.github.io/Fundamentos-de-Hardware/">Abrir laboratorio</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/delanieta/Fundamentos-de-Hardware">Ver repositorio</a>
+</p>
 
 </div>
 
 ---
 
-### `05. Mi actividad en GitHub`
+### `Mi actividad en GitHub`
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/delanieta/delanieta/output/snake.svg" alt="Snake animation" />
