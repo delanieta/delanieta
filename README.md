@@ -16,7 +16,11 @@
 
 <br>
 
-<img src="./tools-v2.svg" alt="Tecnologías y herramientas" width="100%" />
+<img src="./tools-blue-heading.svg" alt="Tecnologías y herramientas" width="100%" />
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=linux,windows,ubuntu,debian,bash,powershell,git,github,vscode,mysql,docker,python&theme=dark&perline=12" width="620" alt="Tecnologías y herramientas" />
 
 <br>
 
