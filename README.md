@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="./terminal.svg" alt="Personal Terminal" width="100%" />
+<img src="./terminal-blue-window.svg" alt="Personal Terminal" width="100%" />
 
 </div>
 
