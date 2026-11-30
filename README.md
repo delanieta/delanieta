@@ -1,7 +1,6 @@
 <div align="center">
 
-
-<img src="./banner-code.svg" alt="Personal Lab" width="100%" />
+<img src="./banner-blue.svg" alt="Personal Lab" width="100%" />
 
 <br>
 
