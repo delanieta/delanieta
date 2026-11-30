@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="./about.svg" alt="Sobre mí — Estudiante de ASIR" width="100%" />
+<img src="./about-blue.svg" alt="Sobre mí — Estudiante de ASIR" width="100%" />
 
 <br>
 
